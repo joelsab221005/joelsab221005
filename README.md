@@ -58,7 +58,7 @@ To build a career in **Design Verification and VLSI Engineering**, contributing 
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: www.linkedin.com/in/joel-sabastint-ece
 - GitHub: https://github.com/joelsab221005
 
 ---
